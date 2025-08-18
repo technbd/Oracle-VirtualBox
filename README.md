@@ -118,6 +118,15 @@ VirtualBox has **06 main network modes**, and the one you choose decides whether
 
 
 
+### Networking Architecture:
+
+
+![alt text](./assets/24.virtual-box-net.png)
+
+
+
+
+
 ---
 ---
 
